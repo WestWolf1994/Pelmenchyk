@@ -11,8 +11,9 @@ window.PELMENCHYK_CONFIG = {
   // Supabase: база замовлень, меню, адмінка. Дані беруться в Supabase → Project Settings → API.
   // Підставте ваші дані з проекту Supabase. Anon / publishable key — публічний, але він потрібний
   // для клієнтського JS. service_role не вставляйте сюди.
-  supabaseUrl: "https://YOUR_PROJECT_ID.supabase.co",
-  supabaseAnonKey: "YOUR_SUPABASE_ANON_KEY",
+  selfHosted: true,   // сайт працює з власним сервером server/server.js (без Supabase)
+  supabaseUrl: "",
+  supabaseAnonKey: "",
 
   // true — показувати вибір «Оплатити онлайн» (потрібна розгорнута функція payment, див. README).
   onlinePayment: false,
